@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Dubai Deal Check — free, personal, honest | Riki Slama</title>
+<meta name="description" content="Tell me your budget and your goal — or send the offer you already got — and I'll build you my full report on the best Dubai deal for you. Free.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,600&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#13203A; --navy2:#1B2C4E; --cream:#F4EEE6; --paper:#FBF8F3;
+    --rose:#D4587A; --rose2:#E07A96; --yellow:#F5C842; --slate:#55688C; --muted:#8C99B2;
+    --hair:rgba(85,104,140,.28);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Archivo','Segoe UI',Arial,sans-serif; color:var(--navy); background:var(--paper); font-size:16px; line-height:1.6;}
+  .wrap{max-width:880px; margin:0 auto; padding:0 28px;}
+
+  .eyebrow{font-size:11.5px; letter-spacing:.26em; font-weight:800; text-transform:uppercase; color:var(--rose);}
+  h2.sec{font-family:'Newsreader',Georgia,serif; font-weight:500; font-size:34px; line-height:1.15; margin:10px 0 18px;}
+  h2.sec em{font-style:italic; color:var(--rose);}
+
+  .btn{display:inline-block; background:var(--rose); color:#fff; font-weight:700; font-size:16px; letter-spacing:.04em; padding:17px 36px; text-decoration:none; transition:background .15s;}
+  .btn:hover{background:var(--rose2);}
+  .btn small{display:block; font-weight:500; font-size:12px; opacity:.85; letter-spacing:.02em; margin-top:2px;}
+  .btn2{display:inline-block; background:transparent; color:var(--cream); border:1.5px solid var(--slate); font-weight:600; font-size:15px; letter-spacing:.03em; padding:15px 30px; text-decoration:none; margin-left:14px; transition:border-color .15s,color .15s;}
+  .btn2:hover{border-color:var(--yellow); color:var(--yellow);}
+  .btn2 small{display:block; font-weight:400; font-size:11.5px; opacity:.75; margin-top:2px;}
+  @media(max-width:700px){.btn2{margin-left:0; margin-top:12px;}}
+
+  /* ===== hero ===== */
+  .hero{background:var(--navy); color:var(--cream); padding:30px 0 0; position:relative; overflow:hidden;}
+  .hero .top{display:flex; justify-content:space-between; align-items:center; padding-bottom:22px; border-bottom:1px solid rgba(85,104,140,.5);}
+  .wordmark{font-weight:800; letter-spacing:.26em; font-size:13px;}
+  .hero .tag{font-weight:600; letter-spacing:.2em; font-size:10.5px; color:var(--rose); border:1px solid var(--rose); padding:6px 13px; text-transform:uppercase;}
+  .hero h1{font-family:'Newsreader',Georgia,serif; font-weight:500; font-size:clamp(34px,5.4vw,52px); line-height:1.1; margin:44px 0 20px; max-width:17ch;}
+  .hero h1 em{font-style:italic; color:var(--yellow);}
+  .hero .sub{font-size:19px; line-height:1.6; color:var(--cream); max-width:56ch; opacity:.92;}
+  .hero .sub b{color:var(--yellow); font-weight:600;}
+  .hero .cta{margin:34px 0 0;}
+  .hero .quiet{font-size:13px; color:var(--muted); margin-top:14px;}
+  .proofstrip{display:flex; gap:0; margin-top:46px; border-top:1px solid rgba(85,104,140,.5);}
+  .proofstrip>div{flex:1; padding:22px 24px 26px; border-left:1px solid rgba(85,104,140,.5);}
+  .proofstrip>div:first-child{border-left:none; padding-left:0;}
+  .proofstrip .n{font-family:'Newsreader',Georgia,serif; font-size:30px; color:var(--yellow); font-weight:500;}
+  .proofstrip .t{font-size:12.5px; color:var(--muted); margin-top:4px; line-height:1.5;}
+
+  section{padding:64px 0;}
+  section.alt{background:#F1EBE1;}
+
+  /* ===== stack ===== */
+  .stack{border-top:1px solid var(--hair); margin-top:6px;}
+  .stack>div{display:flex; gap:22px; padding:20px 0; border-bottom:1px solid var(--hair); align-items:baseline;}
+  .stack .no{font-family:'Newsreader',Georgia,serif; font-style:italic; font-size:20px; color:var(--rose); min-width:30px;}
+  .stack b{font-weight:700;}
+  .stack p{font-size:15px; color:#2A3A5C; margin-top:3px;}
+
+  /* ===== how ===== */
+  .how{display:grid; grid-template-columns:repeat(3,1fr); gap:26px; margin-top:8px;}
+  .how>div{background:var(--paper); border:1px solid var(--hair); padding:26px 24px;}
+  .how .n{width:30px; height:30px; background:var(--navy); color:var(--cream); border-radius:50%; font-size:14px; font-weight:700; display:flex; align-items:center; justify-content:center; margin-bottom:14px;}
+  .how b{font-size:16.5px; display:block; margin-bottom:8px;}
+  .how p{font-size:14px; color:#2A3A5C;}
+  @media(max-width:700px){.how{grid-template-columns:1fr;} .proofstrip{flex-direction:column;} .proofstrip>div{border-left:none; border-top:1px solid rgba(85,104,140,.4); padding-left:0;}}
+
+  /* ===== guarantee ===== */
+  .guarantee{background:var(--navy); color:var(--cream); padding:40px 44px; position:relative; margin-top:8px;}
+  .guarantee .eyebrow{color:var(--rose);}
+  .guarantee p{font-family:'Newsreader',Georgia,serif; font-size:23px; line-height:1.5; margin-top:12px;}
+  .guarantee p b{color:var(--yellow); font-weight:600;}
+  .guarantee .fine{font-family:'Archivo'; font-size:13.5px; color:var(--muted); margin-top:16px;}
+
+  /* ===== fears ===== */
+  .fears>div{padding:22px 0; border-bottom:1px solid var(--hair);}
+  .fears .q{font-weight:700; font-size:17px; margin-bottom:8px;}
+  .fears .q::before{content:"— "; color:var(--rose);}
+  .fears p{font-size:15px; color:#2A3A5C; max-width:70ch;}
+  .fears .src{font-size:11.5px; color:var(--slate); margin-top:6px;}
+
+  /* ===== about ===== */
+  .about{display:flex; gap:40px; align-items:flex-start;}
+  .about .photo{width:220px; height:270px; background:linear-gradient(160deg,var(--navy2),var(--navy)); flex-shrink:0; display:flex; align-items:center; justify-content:center; color:var(--muted); font-size:11px; letter-spacing:.2em;}
+  .about .photo img{width:100%; height:100%; object-fit:cover;}
+  .about p{font-size:16px; line-height:1.75; margin-bottom:14px;}
+  .about .hl{background:var(--yellow); padding:0 6px; font-weight:600;}
+  @media(max-width:700px){.about{flex-direction:column;} .about .photo{width:100%;}}
+
+  /* ===== final ===== */
+  .final{background:var(--navy); color:var(--cream); text-align:center; padding:72px 0 0;}
+  .final h2{font-family:'Newsreader',Georgia,serif; font-weight:500; font-size:38px; line-height:1.15;}
+  .final h2 em{font-style:italic; color:var(--yellow);}
+  .final .sub2{font-size:16px; color:var(--muted); margin:16px auto 30px; max-width:52ch;}
+  .final .quiet{font-size:13px; color:var(--muted); margin-top:14px;}
+  .signoff{display:flex; flex-direction:column; align-items:center; gap:10px; margin-top:56px; padding:34px 0 40px; border-top:1px solid rgba(85,104,140,.5);}
+  .signoff img{height:52px;}
+  .signoff .bar{font-size:12.5px; color:var(--muted); letter-spacing:.06em;}
+</style>
+</head>
+<body>
+
+  <!-- ===== HERO ===== -->
+  <div class="hero">
+    <div class="wrap">
+      <div class="top">
+        <div class="wordmark">INVEST&nbsp;WITH&nbsp;RIKI</div>
+        <div class="tag">Free · Personal · No obligation</div>
+      </div>
+      <h1>Before you buy in Dubai — <em>let me check the deal.</em></h1>
+      <p class="sub">Tell me your budget and your goal — passive income or a holiday home — or send me the offer you already got. I'll build you <b>my full written report</b> on the best Dubai deal for you: the same screening I use before I put in my own money. <b>It costs you nothing.</b></p>
+      <div class="cta">
+        <a class="btn" href="https://wa.me/972542293000?text=CHECK" target="_blank">Send&nbsp;“CHECK”&nbsp;on&nbsp;WhatsApp<small>I answer personally — usually the same day</small></a>
+        <a class="btn2" href="https://calendar.app.google/iLvHMYbicFdzH8mh9" target="_blank">Or book your free Zoom now<small>pick a time that works for you — 30 minutes</small></a>
+      </div>
+      <div class="quiet">No list. No spam. One conversation, one report.</div>
+      <div class="proofstrip">
+        <div><div class="n">More than 3</div><div class="t">countries where I've bought property with my own money</div></div>
+        <div><div class="n">€60K → €2.5M+</div><div class="t">my own cash at the start — my portfolio today</div></div>
+        <div><div class="n">700+</div><div class="t">clients our company has guided through Dubai purchases</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== WHY FREE ===== -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">Why is it free?</div>
+      <h2 class="sec">I'm here <em>for you.</em></h2>
+      <p style="max-width:62ch; font-size:17px;">My fee comes from the developer — the accompaniment costs you nothing. And because the deal has to pass the same questions I ask before investing my own money, the easiest way to protect you is to show you everything: every number, every source, in writing.</p>
+    </div>
+  </section>
+
+  <!-- ===== THE STACK ===== -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="eyebrow">The Dubai Deal Check</div>
+      <h2 class="sec">What you get — <em>all of it included.</em></h2>
+      <div class="stack">
+        <div><span class="no">01</span><div><b>A free call that starts with “if”, not “what”.</b><p>First we check whether Dubai fits you at all — your goal, your timeline, your money. If it doesn't, I'll say so and you've lost 30 minutes.</p></div></div>
+        <div><span class="no">02</span><div><b>My full written check report.</b><p>The area's real sold prices and rents — today vs one and three years ago. The developer's delivery record. The money in plain words, as a range, never a promise. The risks, said out loud.</p></div></div>
+        <div><span class="no">03</span><div><b>A deal matched to you — not to a catalogue.</b><p>Income, holiday home, lower or higher risk: the project is chosen around your goal.</p></div></div>
+        <div><span class="no">04</span><div><b>The whole purchase, from your sofa.</b><p>You say yes → agreement and booking the same week, fully remote, every step transparent.</p></div></div>
+        <div><span class="no">05</span><div><b>Want to see it with your own eyes?</b><p>Our team meets you in Dubai and tours with you.</p></div></div>
+        <div><span class="no">06</span><div><b>After the keys: you're never alone.</b><p>Furnishing, renting and full management, A to Z — the only paid service, priced in writing up front.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GUARANTEE ===== -->
+  <section>
+    <div class="wrap">
+      <div class="guarantee">
+        <div class="eyebrow">My guarantee, in writing</div>
+        <p>You always receive the full report — <b>every number, every source.</b> And if the deal doesn't pass my check, the report says so. <b>Even if it means you don't buy.</b></p>
+        <div class="fine">This is information to decide with, not financial advice. Prices in AED. Every figure carries its source.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEARS ===== -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="eyebrow">The questions everyone asks quietly</div>
+      <h2 class="sec">Fair questions. <em>Straight answers.</em></h2>
+      <div class="fears">
+        <div>
+          <div class="q">“Is my money safe there?”</div>
+          <p>Off-plan buyer payments in Dubai go into an escrow account protected by law — the developer can only draw the money as construction actually advances, under government supervision.</p>
+          <div class="src">Source: Dubai Law No. 8 of 2007 (escrow accounts for real estate development)</div>
+        </div>
+        <div>
+          <div class="q">“Can a foreigner even own property?”</div>
+          <p>Yes — full ownership, in your name, in designated freehold areas. Tens of thousands of foreign buyers register purchases every year, and property from AED 2M can qualify you for a 10-year Golden Visa.</p>
+          <div class="src">Source: Dubai Land Department · UAE Golden Visa official criteria</div>
+        </div>
+        <div>
+          <div class="q">“And the taxes?”</div>
+          <p>No annual property tax, no tax on your rent, no tax on your gain when you sell. You pay a one-time 4% registration fee at purchase. That's the whole list.</p>
+          <div class="src">Source: Dubai Land Department fee schedule</div>
+        </div>
+        <div>
+          <div class="q">“Is it safe to visit, to live?”</div>
+          <p>Dubai and Abu Dhabi consistently rank among the safest large cities in the world — year after year, ahead of most European capitals.</p>
+          <div class="src">Source: Numbeo Safety Index (current year)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">Who's checking</div>
+      <h2 class="sec">I invest the way <em>I'll guide you.</em></h2>
+      <div class="about">
+        <div class="photo"><img src="riki.jpg" alt="Riki Slama"></div>
+        <div>
+          <p>My first property was the one nobody else could even get into: a tiny, neglected apartment with a difficult seller. I came at 7 in the morning when he asked, saw the 4.5-meter ceilings where everyone else saw the mess — and 18 months later that deal <span class="hl">more than doubled my money.</span></p>
+          <p>Since then I've bought property in more than three countries, built a portfolio worth over €2.5M, and spent 12 years walking international buyers through deals in a language and system they didn't know — contracts, utilities, everything. They came back year after year, because nobody stood next to them like that before.</p>
+          <p>Dubai is where my own next money goes. Not because of the brochures — because the three rules I invest by are simply the law there: enter with a payment plan, hold in a liquid area, keep the profit untaxed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CTA + SIGNATURE ===== -->
+  <div class="final">
+    <div class="wrap">
+      <h2>Your deal, checked. <em>Free.</em></h2>
+      <p class="sub2">One word on WhatsApp. Two questions from me. Then a real answer — in writing.</p>
+      <a class="btn" href="https://wa.me/972542293000?text=CHECK" target="_blank">Send&nbsp;“CHECK”&nbsp;on&nbsp;WhatsApp<small>or DM “CHECK” to @investwithriki</small></a>
+      <a class="btn2" href="https://calendar.app.google/iLvHMYbicFdzH8mh9" target="_blank">Book your free Zoom<small>pick a time — 30 minutes</small></a>
+      <div class="quiet">If the honest answer is “don't buy” — that's the answer you'll get.</div>
+      <div class="signoff">
+        <img src="signature-cream.png" alt="Riki">
+        <svg width="112" height="112" viewBox="0 0 200 200" role="img" aria-label="Checked by Riki seal">
+          <defs><path id="sealL" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"></path></defs>
+          <circle cx="100" cy="100" r="96" fill="none" stroke="#F4EEE6" stroke-width="2"></circle>
+          <circle cx="100" cy="100" r="54" fill="none" stroke="#55688C" stroke-width="1.5"></circle>
+          <text font-family="Archivo, sans-serif" font-size="13.5" font-weight="600" letter-spacing="2.5" fill="#F4EEE6"><textPath href="#sealL">CHECKED BY RIKI · SOURCES INCLUDED · 12 YEARS ·</textPath></text>
+          <polyline points="72,124 72,92 86,92 86,124" fill="none" stroke="#F4EEE6" stroke-width="1.6"></polyline>
+          <polyline points="86,124 86,76 106,76 106,124" fill="none" stroke="#F4EEE6" stroke-width="1.6"></polyline>
+          <polyline points="106,124 106,98 118,86 130,98 130,124" fill="none" stroke="#F4EEE6" stroke-width="1.6"></polyline>
+          <line x1="64" y1="124" x2="138" y2="124" stroke="#55688C" stroke-width="1.6"></line>
+          <line x1="80" y1="70" x2="124" y2="132" stroke="#D4587A" stroke-width="1" stroke-dasharray="3 3"></line>
+        </svg>
+        <div class="bar">RIKI SLAMA · 12 YEARS IN REAL ESTATE · INVESTING IN MORE THAN 3 COUNTRIES</div>
+        <div class="bar">rikislamaproperty@gmail.com</div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
